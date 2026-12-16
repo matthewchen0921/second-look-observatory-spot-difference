@@ -8,6 +8,10 @@
 // (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
 // in screenshots/ (the first by name is the cover) and run it.
 //
+// This entry is Second Look Observatory — The Twin Plates: five pairs of
+// hand-drawn canvas pictures (aurora observatory, oasis caravan, vintage
+// station, canopy laboratory, winter library) hiding 44 planted
+// differences between the original plate and its twin.
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
@@ -19,6 +23,8 @@ import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
+const ENTRY_TITLE = 'Second Look Observatory — The Twin Plates';
+void ENTRY_TITLE; // named for the dossier reader; the game titles itself
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
